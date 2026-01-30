@@ -1,0 +1,48 @@
+.bubbleContainer {
+    display: flex;
+    margin-bottom: 1.5rem;
+    width: 100%;
+}
+
+.user {
+    justify-content: flex-end;
+}
+
+.assistant {
+    justify-content: flex-start;
+    flex-direction: column;
+}
+
+.textBubble {
+    max-width: 80%;
+    padding: 1rem 1.5rem;
+    border-radius: 20px;
+    font-size: 1rem;
+    line-height: 1.5;
+    position: relative;
+}
+
+.user .textBubble {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+    border-bottom-right-radius: 4px;
+}
+
+.assistant .textBubble {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--foreground);
+    border-bottom-left-radius: 4px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.packagesContainer {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    padding: 1rem 0.5rem;
+    margin-top: 1rem;
+    width: 100%;
+    /* Hide scrollbar but keep functionality */
+    scrollbar-width: thin;
+}
